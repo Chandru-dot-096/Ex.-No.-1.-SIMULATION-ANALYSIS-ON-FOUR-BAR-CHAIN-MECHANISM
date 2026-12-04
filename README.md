@@ -25,12 +25,17 @@
 ###   3. With B as centre, BC = AD = 80mm draw an arc 
 ###   4. With D as centre, CD = 80 mm draw another arc 
 ###   5. Join BC and DC 
-<img width="1457" height="897" alt="Screenshot 2026-12-02 160800" src="https://github.com/user-attachments/assets/a82e8534-f82f-406c-8c6d-4afe3339dce1" />
-<img width="1447" height="887" alt="Screenshot 2026-12-02 160815" src="https://github.com/user-attachments/assets/ba90b801-fd27-4387-9bed-54c2293fc1cc" />
+
 
 
 
 ## Output:
+
+<img width="1208" height="775" alt="WhatsApp Image 2026-12-04 at 3 20 07 PM (1)" src="https://github.com/user-attachments/assets/60993e5b-70f7-4426-aaa7-d129e3a9b6f5" />
+<img width="1266" height="676" alt="WhatsApp Image 2026-12-04 at 3 20 14 PM" src="https://github.com/user-attachments/assets/38acb5b8-2eb7-426f-a9cc-d30c388a1ac5" />
+<img width="1004" height="480" alt="WhatsApp Image 2026-12-04 at 3 20 22 PM (1)" src="https://github.com/user-attachments/assets/68790523-118c-4e34-8ff0-919a76db8660" />
+
+
 
 
 ### Name:CHANDRU M
